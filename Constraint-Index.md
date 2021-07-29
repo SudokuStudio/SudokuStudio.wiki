@@ -6,6 +6,8 @@
 * Diagonals; digits along the marked diagonal(s) may not repeat
 * Disjoint Groups; digits in the same relative position to their box may not repeat
 * Nonconsecutive; [orthogonally | diagonally] adjacent digits may not be consecutive
+* Self Taxicab; todo
+* Taxicab; todo (see Self Taxicab)
 ## Local constraints:
 * Arrow; digits along arrows must sum to the digit in the circle; digits may repeat
 * Between; digits on between lines must be greater than one circle and less than the other; digits may repeat
@@ -23,10 +25,8 @@
 * Ratio; cells separated by a black dot must have a ratio of 2, or the number given (see Difference)
 * Renban; digits along renban lines must be in a consecutive set in any order; digits may not repeat
 * Sandwich; sandwich clues outside the grid indicate the sum of the digits between the 1 and the 9 in the indicated row or column
-* Self Taxicab; todo
 * Skyscraper; skyscraper clues outside the grid indicate the number of digits greater than all previous digits in that direction
 * Slow Thermo; digits on slow thermos increase or stay the same from bulb to tip; digits may repeat (see Thermo)
-* Taxicab; todo (see Self Taxicab)
 * Thermo; digits on thermos increase from bulb to tip and may not repeat (see Slow Thermo)
 * Whisper; adjacent digits along whispers must differ by at least 5; digits may repeat
 * XV; cells separated by a roman numeral must sum to that number

@@ -3,9 +3,9 @@
 * Antiking; digits a chess king's move apart may not repeat
 * Diagonals; digits along the marked diagonal(s) may not repeat
 * Disjoint Groups; digits in the same relative position to their box may not repeat
-* Nonconsecutive; [orthogonally | diagonally] adjacent digits may not be consecutive
-* Self Taxicab; todo
-* Taxicab; todo (see Self Taxicab)
+* Nonconsecutive; [edge | corner] adjacent digits may not be consecutive
+* Self Taxicab; digits _n_ cells apart, by edge adjacency only, may not repeat, where _n_ is the digit in the cell
+* Taxicab; digits _n_ cells apart, by edge adjacency only, may not repeat, where _n_ is a preset number
 # Local constraints:
 * Arrow; digits along arrows must sum to the digit in the circle; digits may repeat
 * Between; digits on between lines must be greater than one circle and less than the other; digits may repeat
@@ -28,8 +28,6 @@
 * Thermo; digits on thermos increase from bulb to tip and may not repeat (see Slow Thermo)
 * Whisper; adjacent digits along whispers must differ by at least 5; digits may repeat
 * XV; cells separated by a roman numeral must sum to that number
-* XSum; todo
-
-
+* X-Sum; the first _x_ digits (including the first cell) must sum to the number clued outside of the grid, where _x_ is the first cell in the row or column
 
 

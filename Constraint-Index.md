@@ -1,6 +1,4 @@
-# Constraint index
-
-## Global constraints:
+# Global constraints:
 * Antiknight; digits a chess knight's move apart may not repeat
 * Antiking; digits a chess king's move apart may not repeat
 * Diagonals; digits along the marked diagonal(s) may not repeat
@@ -8,7 +6,7 @@
 * Nonconsecutive; [orthogonally | diagonally] adjacent digits may not be consecutive
 * Self Taxicab; todo
 * Taxicab; todo (see Self Taxicab)
-## Local constraints:
+# Local constraints:
 * Arrow; digits along arrows must sum to the digit in the circle; digits may repeat
 * Between; digits on between lines must be greater than one circle and less than the other; digits may repeat
 * Clone; digits in cloned sets must be the same and in the same order

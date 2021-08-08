@@ -8,8 +8,7 @@
 * Taxicab; digits _n_ cells apart, by edge adjacency only, may not repeat, where _n_ is a preset number
 # Local constraints:
 * Arrow; digits along arrows must sum to the digit in the circle; digits may repeat
-* Between; digits on between lines must be greater than one circle and less than the other; digits may repeat on the line but not the circles
-** if no cells exist on the line then one endpoint is still greater than the other
+* Between; digits on between lines must be greater than one circle and less than the other; digits may repeat on the line but not the circles; if no cells exist on the line then one endpoint is still greater than the other
 * Clone; digits in cloned sets must be the same and in the same order
 * Difference; cells separated by a white dot must differ by 1, or the number given (see Ratio)
 * Even; cells with a gray square must be even (see Odd)
